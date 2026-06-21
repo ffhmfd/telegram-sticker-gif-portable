@@ -1,0 +1,9 @@
+node_modules/
+runtime/node/
+vendor/ffmpeg/
+.downloads/
+.pack/
+cache/
+output/
+config/config.json
+*.zip

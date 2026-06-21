@@ -1,0 +1,17 @@
+{
+  "name": "telegram-sticker-gif-portable",
+  "version": "1.0.0",
+  "description": "Portable Windows x64 Telegram public sticker pack to high-quality GIF converter.",
+  "type": "module",
+  "author": "ffhmfd",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node app/index.js",
+    "check": "node app/index.js --self-test"
+  },
+  "dependencies": {
+    "lottie-web": "^5.13.0",
+    "playwright": "^1.56.1"
+  }
+}
